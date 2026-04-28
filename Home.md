@@ -2,6 +2,8 @@
 
 > Low-level TypeScript SDK for interacting with Canton blockchain nodes.
 
+Example commands and snippets: [[Examples]].
+
 ## AI Agents: Read This First
 
 Before working in this repo, clone or update the local wiki copy and read `Home.md`:
@@ -191,7 +193,7 @@ For user-controlled private keys (wallets):
 4. Sign with private key
 5. `executeExternalTransaction()` - Submit
 
-See [docs/EXTERNAL_SIGNING.md](https://github.com/fairmint/canton-node-sdk/blob/main/docs/EXTERNAL_SIGNING.md) for details.
+See the hosted [External signing](https://canton-node-sdk.fairmint.com/external-signing/) guide for details.
 
 ## NPM Publishing
 
@@ -203,7 +205,8 @@ On every merge to `main`, CI automatically:
 - Generates a changelog from commits since last release
 - Publishes to NPM
 - Creates and pushes a git tag (e.g., `v0.0.128`)
-- Deploys documentation to GitHub Pages
+
+Public documentation is maintained in this wiki and on the [hosted docs site](https://canton-node-sdk.fairmint.com/) ([fairmint/web](https://github.com/fairmint/web) `apps/canton-node-sdk`).
 
 **Version bumping:**
 - Patch bumps (0.0.127 → 0.0.128): Automatic on every merge to main
@@ -227,9 +230,9 @@ Husky hooks should enforce this automatically.
 
 ## Docs
 
-- End-user docs: [sdk.canton.fairmint.com](https://sdk.canton.fairmint.com/)
-- API reference: `docs/` (Jekyll site)
-- External signing: [docs/EXTERNAL_SIGNING.md](https://github.com/fairmint/canton-node-sdk/blob/main/docs/EXTERNAL_SIGNING.md)
+- **This wiki** — architecture, LocalNet, contributing pointers, and [[Examples]]
+- **Hosted docs:** [canton-node-sdk.fairmint.com](https://canton-node-sdk.fairmint.com/) (source: [fairmint/web](https://github.com/fairmint/web) `apps/canton-node-sdk`)
+- **External signing:** [canton-node-sdk.fairmint.com/external-signing](https://canton-node-sdk.fairmint.com/external-signing/)
 
 ## Related Repos
 
@@ -238,6 +241,6 @@ Husky hooks should enforce this automatically.
 | `canton`                      | Trading infrastructure, ADRs                 | `AGENTS.md`                                                              |
 | `canton-explorer`             | Next.js explorer UI                          | `AGENTS.md`, [cantonops.fairmint.com](https://cantonops.fairmint.com/)   |
 | `canton-fairmint-sdk`         | Shared TypeScript utilities                  | `AGENTS.md`                                                              |
-| `ocp-canton-sdk`              | High-level OCP TypeScript SDK                | `AGENTS.md`, [ocp.canton.fairmint.com](https://ocp.canton.fairmint.com/) |
+| `ocp-canton-sdk`              | High-level OCP TypeScript SDK                | `AGENTS.md`, [ocp-canton-sdk.fairmint.com](https://ocp-canton-sdk.fairmint.com/) |
 | `ocp-equity-certificate`      | Soulbound equity certificate smart contracts | `AGENTS.md`                                                              |
 | `open-captable-protocol-daml` | DAML contracts (OCF impl)                    | `AGENTS.md`                                                              |
