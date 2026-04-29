@@ -231,6 +231,7 @@ Husky hooks should enforce this automatically.
 ## Docs
 
 - **This wiki** — architecture, LocalNet, contributing pointers, and [[Examples]]
+- **Module pages:** [[Ledger-JSON-API]], [[Validator-API]], [[Party-utilities]] (consumer-facing prose; former `src/**/README.md` content lives here).
 - **Hosted docs:** [canton-node-sdk.fairmint.com](https://canton-node-sdk.fairmint.com/) (source: [fairmint/web](https://github.com/fairmint/web) `apps/canton-node-sdk`)
 - **External signing:** [canton-node-sdk.fairmint.com/external-signing](https://canton-node-sdk.fairmint.com/external-signing/)
 
