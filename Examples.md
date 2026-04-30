@@ -10,6 +10,17 @@ Runnable TypeScript examples under `examples/` in the [canton-node-sdk](https://
   - Start: `cd quickstart && make start`
 - SDK: from repo root, `npm install`
 
+## Scripts (quick lookup)
+
+| Script | Command | What it shows |
+| ------ | ------- | ------------- |
+| Unified client | `npx tsx examples/canton-quickstart.ts` | `Canton` → ledger / validator / scan |
+| OAuth2 local | `npx tsx examples/localnet-with-oauth2.ts` | Token flow against LocalNet |
+| Create party | `npx tsx examples/create-party.ts [name] [amount]` | Party + funding |
+| Transfer | `npx tsx examples/transfer-amulets.ts <receiver> [amount]` | Amulet transfer offer |
+| External signing | `npx tsx examples/external-signing.ts` | Prepare / sign / execute |
+| Scan + traffic | `npx tsx examples/scan-traffic-status.ts` | Scan reads + traffic |
+
 ## Examples
 
 ### `canton-quickstart.ts` — unified client
@@ -141,5 +152,5 @@ const { partyId } = await createExternalParty({
 
 ## More resources
 
-- [External signing](https://canton-node-sdk.fairmint.com/external-signing/) (hosted docs)
+- [External signing](External-signing)
 - [Integration tests](https://github.com/fairmint/canton-node-sdk/tree/main/test/integration) — more complex scenarios

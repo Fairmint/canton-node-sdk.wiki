@@ -2,6 +2,8 @@
 
 This module provides utilities for creating and managing parties on Canton networks.
 
+Full reference for `createParty` and related helpers: [`reference/utils/party/create-party`](reference/utils/party/create-party) and the **[Reference](Reference)** utilities section.
+
 ## createParty
 
 Creates a party on the specified network with optional funding.

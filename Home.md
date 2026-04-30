@@ -2,7 +2,7 @@
 
 > Low-level TypeScript SDK for interacting with Canton blockchain nodes.
 
-Example commands and snippets: [[Examples]].
+Example commands and snippets: [[Examples]]. Consumer docs (quickstart, API reference, guides) live on this wiki — start at [[Getting-started]] or the [[Reference]] hub.
 
 ## AI Agents: Read This First
 
@@ -193,7 +193,7 @@ For user-controlled private keys (wallets):
 4. Sign with private key
 5. `executeExternalTransaction()` - Submit
 
-See the hosted [External signing](https://canton-node-sdk.fairmint.com/external-signing/) guide for details.
+See [[External-signing]] for the full walkthrough.
 
 ## NPM Publishing
 
@@ -206,7 +206,7 @@ On every merge to `main`, CI automatically:
 - Publishes to NPM
 - Creates and pushes a git tag (e.g., `v0.0.128`)
 
-Public documentation is maintained in this wiki and on the [hosted docs site](https://canton-node-sdk.fairmint.com/) ([fairmint/web](https://github.com/fairmint/web) `apps/canton-node-sdk`).
+Public documentation for the SDK lives in **this wiki** (quickstart, reference pages, guides, external signing). The npm package README remains the short entry point for the repo.
 
 **Version bumping:**
 - Patch bumps (0.0.127 → 0.0.128): Automatic on every merge to main
@@ -230,10 +230,13 @@ Husky hooks should enforce this automatically.
 
 ## Docs
 
-- **This wiki** — architecture, LocalNet, contributing pointers, and [[Examples]]
-- **Module pages:** [[Ledger-JSON-API]], [[Validator-API]], [[Party-utilities]] (consumer-facing prose; former `src/**/README.md` content lives here).
-- **Hosted docs:** [canton-node-sdk.fairmint.com](https://canton-node-sdk.fairmint.com/) (source: [fairmint/web](https://github.com/fairmint/web) `apps/canton-node-sdk`)
-- **External signing:** [canton-node-sdk.fairmint.com/external-signing](https://canton-node-sdk.fairmint.com/external-signing/)
+- **[[Getting-started]]** — install, env vars, first calls
+- **[[Reference]]** — hub linking to every hand-written method / utility page under `reference/`
+- **[[Guides]]** — task-focused recipes + links to deeper pages
+- **[[Examples]]** — runnable `examples/` scripts
+- **[[External-signing]]**, **[[LocalNet-testing]]**, **[[Features]]**, **[[Utils]]**
+- **Module intros:** [[Ledger-JSON-API]], [[Validator-API]], [[Party-utilities]] (short prose; pair with `reference/` pages)
+- **[[Contributing]]** — SDK contributor patterns
 
 ## Related Repos
 
