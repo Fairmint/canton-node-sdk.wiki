@@ -6,6 +6,7 @@
 * [[Guides]]
 * [[Examples]]
 * [[External-signing]]
+* [[Health-checks]]
 * [[LocalNet-testing]]
 * [[Features]]
 * [[Utils]]
