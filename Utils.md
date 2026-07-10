@@ -16,6 +16,10 @@ Utilities are **named exports** alongside `Canton` / `clients` — they encode c
 
 [`parseFeesFromEventTree`](Reference), [`formatFeeAmount`](Reference).
 
+### Health
+
+[`waitForReady`](Health-checks) — polls `Canton.checkHealth()` until selected services are healthy.
+
 ## Complete list
 
 See **[Reference](Reference)** and search for Traffic, External signing, or Transaction batches for adjacent helpers.

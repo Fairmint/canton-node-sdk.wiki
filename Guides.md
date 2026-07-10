@@ -9,6 +9,7 @@ Start with **[Quickstart](Getting-started)** if you have not installed the packa
 | **[Integration basics](guides/integration-basics)** | Configure OAuth / env, perform first authenticated requests, create a party |
 | **[Ledger operations](guides/ledger-operations)** | ACS snapshot, async submit + completions, update streams |
 | **[LocalNet & transfers](guides/localnet-and-transfers)** | Smoke-test LocalNet, external signing entry points, transfer Amulets |
+| **[Health checks](Health-checks)** | Check readiness/liveness and wait for LocalNet services |
 
 ## Deep dives (legacy pages)
 
