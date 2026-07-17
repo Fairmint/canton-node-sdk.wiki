@@ -1,18 +1,23 @@
-# canton-node-sdk documentation moved
+# Canton Node SDK
 
-The public documentation is now versioned with the package:
+`@fairmint/canton-node-sdk` is the low-level public TypeScript SDK for Canton Ledger JSON,
+Validator, and Scan APIs.
 
-- [README and install](https://github.com/Fairmint/canton-node-sdk/blob/main/README.md)
-- [Guide index](https://github.com/Fairmint/canton-node-sdk/blob/main/docs/README.md)
-- [Getting started](https://github.com/Fairmint/canton-node-sdk/blob/main/docs/getting-started.md)
-- [API map and examples](https://github.com/Fairmint/canton-node-sdk/blob/main/docs/api-and-examples.md)
-- [External-party signing](https://github.com/Fairmint/canton-node-sdk/blob/main/docs/external-signing.md)
-- [LocalNet development](https://github.com/Fairmint/canton-node-sdk/blob/main/docs/localnet.md)
+## Read by depth
 
-For exhaustive, version-accurate detail, follow the
-[public entrypoint](https://github.com/Fairmint/canton-node-sdk/blob/main/src/index.ts), generated
-client source, examples, and tests.
+1. [[Getting started]] covers installation, the unified client, and configuration.
+2. [[Features]] maps the three API clients and higher-level helpers.
+3. [[Examples]] points to maintained runnable flows.
+4. [[External signing]] explains the prepare-sign-submit custody boundary.
+5. [[LocalNet testing]] covers the published launcher and repository integration path.
+6. [[Reference]] links each subsystem to current source and types.
 
-Migration review: [canton-node-sdk PR #388](https://github.com/Fairmint/canton-node-sdk/pull/388).
-The wiki history remains available for archaeology, but this page intentionally contains no
-duplicate narrative.
+The supported package surface is [`src/index.ts`](https://github.com/Fairmint/canton-node-sdk/blob/main/src/index.ts).
+Use this wiki for narrative; use the installed declarations, generated-client source, examples, and
+tests for exact methods, request shapes, and error behavior.
+
+```bash
+npm install @fairmint/canton-node-sdk
+```
+
+The package requires Node.js 22 or newer and is published under the MIT license.
