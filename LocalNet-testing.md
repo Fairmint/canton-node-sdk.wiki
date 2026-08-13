@@ -1,26 +1,54 @@
 # LocalNet testing
 
-Consumers can use the published launcher without reaching into `node_modules` internals:
+LocalNet lifecycle and shared test helpers live in
+[`@fairmint/canton-dev-tools`](https://www.npmjs.com/package/@fairmint/canton-dev-tools)
+(see its [COMPATIBILITY.md](https://github.com/Fairmint/canton-dev-tools/blob/main/COMPATIBILITY.md)).
+This SDK does not publish a LocalNet CLI or `scripts/localnet-cloud.sh`.
+
+## Ownership (ENG-1635)
+
+`@fairmint/canton-dev-tools` owns LocalNet (CLI, pins, and shared test helpers). This SDK does
+not ship a LocalNet engine or `canton-localnet` binary.
+
+## Commands
+
+From a checkout of this repository (`@fairmint/canton-dev-tools` is an exact-pinned devDependency):
 
 ```bash
-npx @fairmint/canton-node-sdk start
-npx @fairmint/canton-node-sdk verify
-npx @fairmint/canton-node-sdk stop
-```
-
-Repository contributors use the pinned quickstart submodules and package scripts:
-
-```bash
-git submodule update --init --depth 1 libs/splice
-git submodule update --init --recursive libs/cn-quickstart
 npm install
-npm run localnet:verify
+npm run localnet:start
+npm run localnet:readiness   # alias: localnet:smoke
+npm run localnet:teardown    # alias: localnet:stop
 ```
 
-[`bin/canton-localnet`](https://github.com/Fairmint/canton-node-sdk/tree/main/bin/canton-localnet),
-[`scripts/localnet`](https://github.com/Fairmint/canton-node-sdk/tree/main/scripts/localnet), and
-[`package.json`](https://github.com/Fairmint/canton-node-sdk/blob/main/package.json) define current
-containers, ports, readiness, and teardown behavior.
+Or call the Dev Tools CLI directly:
+
+```bash
+npx @fairmint/canton-dev-tools start
+npx @fairmint/canton-dev-tools readiness
+npx @fairmint/canton-dev-tools teardown
+```
+
+See [`package.json`](https://github.com/Fairmint/canton-node-sdk/blob/main/package.json) for the
+full `localnet:*` script map.
+
+## Integration helpers
+
+```ts
+import {
+  buildIntegrationTestClientConfig,
+  getLocalnetParticipantAdminLedgerClient,
+} from '@fairmint/canton-dev-tools/testing';
+```
+
+Domain integration tests under `test/integration/localnet/**` stay in this repository; only their
+imports come from Dev Tools.
+
+See
+[`docs/package-boundary.md`](https://github.com/Fairmint/canton-node-sdk/blob/main/docs/package-boundary.md)
+for what the npm package publishes versus CI-only surfaces.
+
+## Docker warning
 
 LocalNet mutates Docker state and local volumes. Use the wrapper instead of reusing containers from
 a different package line, and stop the environment after verification.
