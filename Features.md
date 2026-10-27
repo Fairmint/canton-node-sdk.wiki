@@ -14,6 +14,9 @@
 Utilities compose client calls for party onboarding, external transaction signing, Amulet
 transfers, event parsing, mining-round and traffic queries, polling, and transaction batching.
 
+The [[DA Registry]] module adds typed command builders, DA's off-ledger Registry API client, and
+the ledger helpers for Digital Asset Registry integrations, pinned to DA's 0.14.4 utility bundle.
+
 Helpers still require the caller to supply the correct party, network identifiers, disclosures, and
 authorization. Read each helper's current input type and tests before using it in a write path.
 

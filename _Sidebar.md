@@ -5,6 +5,7 @@
 * [[Features]]
 * [[Examples]]
 * [[External signing]]
+* [[DA Registry]]
 * [[LocalNet testing]]
 * [[Health checks]]
 * [[Reference]]

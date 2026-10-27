@@ -10,6 +10,7 @@ into the subsystem that owns the behavior:
 | Ledger, Validator, and Scan clients | [`src/clients`](https://github.com/Fairmint/canton-node-sdk/tree/main/src/clients) |
 | Configuration, auth, HTTP, errors, and logging | [`src/core`](https://github.com/Fairmint/canton-node-sdk/tree/main/src/core) |
 | Composed flows | [`src/utils`](https://github.com/Fairmint/canton-node-sdk/tree/main/src/utils) |
+| DA Registry tooling | [`src/da-registry`](https://github.com/Fairmint/canton-node-sdk/tree/main/src/da-registry) |
 | Executable examples | [`examples`](https://github.com/Fairmint/canton-node-sdk/tree/main/examples) |
 | Unit and integration evidence | [`test`](https://github.com/Fairmint/canton-node-sdk/tree/main/test) |
 
